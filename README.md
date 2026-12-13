@@ -1,7 +1,5 @@
 # Airline_Reservation_System
-A collaborative C++ console-based Airline Reservation System featuring flight scheduling, seat booking, ticket cancellation, and passenger record management using OOP and file handling.
-
-✈️ Airline Reservation System (C++ & Data Structures)
+Airline Reservation System (C++ & Data Structures)
 
 A collaborative C++ console-based Airline Reservation System built using custom Data Structures (Linked Lists, Stacks, Queues, and 2D Seat Mapping) to manage flights, passenger bookings, waitlists, and cancellations.
 My Contributions (ID: 73925):
